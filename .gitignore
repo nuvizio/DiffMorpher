@@ -2,3 +2,7 @@ lora/
 __pycache__/
 results/
 core*
+
+# UV virtual environment
+.venv/
+.python-version
